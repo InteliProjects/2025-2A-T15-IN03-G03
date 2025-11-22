@@ -1,0 +1,29 @@
+# Análise de dados
+pandas
+numpy
+
+# Machine Learning
+scikit-learn
+imbalanced-learn
+xgboost
+
+# Visualização
+matplotlib
+seaborn
+
+# Estatística e análise
+scipy
+
+# API e backend
+fastapi
+uvicorn
+python-multipart
+
+# Persistência de modelos
+joblib
+
+# Interpretabilidade de modelos
+shap
+
+# Utilitários
+tabulate
